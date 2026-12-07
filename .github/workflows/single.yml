@@ -73,7 +73,11 @@ jobs:
             Orange Pi 5 / 5 PLUS  自作ディスクイメージ
             ビルド日時: ${{ steps.date.outputs.now }}
             ベースカーネル: ${{ steps.kernel.outputs.kernel_version }}
-
+            ---
+            ### Kernel update 2026-12-07
+            ---
+            ### Kernel update 2026-12-01
+            ---
             ### Kernel config update for 7.3
             #### CONFIG_COMPAT=n
             #### CONFIG_KVM=n
