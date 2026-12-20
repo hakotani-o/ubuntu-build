@@ -30,7 +30,7 @@ cd $linux_dir
 git clone --depth 1 https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git -b linux-7.3.y
 #git clone --depth 1 https://github.com/torvalds/linux.git -b v7.3
 
-mkdir minimyth2 && cd minimyth2
+mkdir minimyth2 && cd minimyth2 && cp ../../hym8563.patch .
 # 3559-media-rkvdec-fix-PM-runtime-teardown-ordering-in-remove.patch
 wget https://raw.githubusercontent.com/warpme/minimyth2/refs/heads/master/script/kernel/linux-7.3/files/3559-media-rkvdec-fix-PM-runtime-teardown-ordering-in-remove.patch
 # 3569-media-rkvdec-prime-VDPU383-deblock-warmup-rk3576.patch
