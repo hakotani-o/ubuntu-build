@@ -46,7 +46,7 @@ done
 wget https://raw.githubusercontent.com/archlinuxarm/PKGBUILDs/refs/heads/master/core/linux-aarch64/config
 
 cp ../../ai-config.sh .
-./ai-config.sh
+/bin/bash ./ai-config.sh
 
 # dont delete CONFIG_DRM_TI_SN65DSI86
 #sed -i '/^CONFIG_DRM_TI_SN65DSI86/d' config
