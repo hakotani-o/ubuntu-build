@@ -50,5 +50,5 @@ customization:
 
 artifacts:
   rootfs-tarball:
-    name: ubuntu-26.04-arm64.rootfs.tar
+    name: ubuntu-26.04-arm64.tar.gz
     compression: none
