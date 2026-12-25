@@ -13,11 +13,11 @@ rootfs:
     - restricted
     - universe
     - multiverse
-  mirror: "http://ubuntu.com"
+  mirror: "http://ports.ubuntu.com/ubuntu-ports/"
   pocket: updates
   seed:
     urls:
-      - "https://ubuntu.com"
+      - "https://git.launchpad.net/~ubuntu-core-dev/ubuntu-seeds/+git/"
     branch: resolute
     names:
       - minimal
