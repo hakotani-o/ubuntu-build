@@ -50,13 +50,13 @@ customization:
     - name: "apparmor-profiles"
   extra-snaps:
     - name: snapd
-    - name: core24
-    - name: mesa-2404
+    - name: core26
+    - name: mesa-2604
 #    - name: bare
 #    - name: core22
 #    - name: core24
 #    - name: firefox
-#    - name: gnome-46-2404
+#    - name: gnome-core26
 #    - name: gtk-common-themes
 #    - name: thunderbird
 artifacts:
