@@ -14,13 +14,15 @@ rootfs:
     - universe
     - multiverse
   mirror: "http://ports.ubuntu.com/ubuntu-ports/"
+#  mirror: "http://archive.ubuntu.com/ubuntu/"
   pocket: updates
   seed:
     urls:
-      - "https://git.launchpad.net/~ubuntu-core-dev/ubuntu-seeds/+git/"
+#      - "file://home/ubuntu/seeds/"
+      - "git://git.launchpad.net/~ubuntu-core-dev/ubuntu-seeds/+git/"
     branch: resolute
     names:
-      - minimal
+      - desktop-minimal
     vcs: false
 
 customization:
@@ -51,4 +53,4 @@ customization:
 artifacts:
   rootfs-tarball:
     name: ubuntu-26.04-arm64.tar.gz
-    compression: none
+    compression: gzip
