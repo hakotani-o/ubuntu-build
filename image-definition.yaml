@@ -1,0 +1,54 @@
+name: ubuntu-orangepi5
+display-name: Ubuntu 26.04 rootfs for Orange Pi 5 / 5 Plus
+revision: 3
+architecture: arm64
+series: resolute
+class: preinstalled
+
+rootfs:
+  archive: ubuntu
+  sources-list-deb822: true
+  components:
+    - main
+    - restricted
+    - universe
+    - multiverse
+  mirror: "http://ubuntu.com"
+  pocket: updates
+  seed:
+    urls:
+      - "https://ubuntu.com"
+    branch: resolute
+    names:
+      - minimal
+    vcs: false
+
+customization:
+  extra-packages:
+    # ブート・RK3588ハードウェア・GPU関連
+    - name: "u-boot-tools"
+    - name: "u-boot-menu"
+    - name: "linux-firmware"
+    - name: "mesa-vulkan-drivers"
+    - name: "libgl1-mesa-dri"
+    - name: "cloud-initramfs-growroot"
+    # デスクトップ・OEM初期設定関連
+    - name: "ubuntu-desktop-minimal"
+    - name: "oem-config-gtk"
+    - name: "oem-config-debconf"
+    - name: "ubiquity-slideshow-ubuntu"
+    - name: "localechooser-data"
+    # セキュリティ・ユーティリティ
+    - name: "squashfs-tools"
+    - name: "apparmor-utils"
+    - name: "apparmor-profiles"
+  extra-snaps:
+    - name: snapd
+    - name: core26
+    - name: mesa-2604
+    - name: gtk-common-themes
+
+artifacts:
+  rootfs-tarball:
+    name: ubuntu-26.04-arm64.rootfs.tar
+    compression: none
