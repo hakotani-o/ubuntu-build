@@ -15,7 +15,7 @@ cleanup_loopdev() {
     if [ -b "${loop}" ]; then
         for part in "${loop}"p*; do
             if mnt=$(findmnt -n -o target -S "$part"); then
-                umount "${mnt}"
+                umount -R "${mnt}"
             fi
         done
         losetup -d "${loop}"
@@ -61,7 +61,7 @@ now=`date +%F`
 # Create an empty disk image
 img="./Ubuntu-${kernel_version}-$2-$now.img"
 size="$(( $(wc -c < "${rootfs}" ) / 1024 / 1024 ))"
-truncate -s "$(( size + 512 ))M" "${img}"
+truncate -s "$(( size + 3072 ))M" "${img}"
 
 # Create loop device for disk image
 loop="$(losetup -f)"
